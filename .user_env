@@ -1,0 +1,16 @@
+# Google Gemini
+# Use the Google Gemini API when you need to generate or analyze text, images, video, or structured outputs using Google’s latest multimodal AI models. Authenticate requests with your Gemini API key stored as `GEMINI_API_KEY` environment variable. For Python, use the `google-genai` Python SDK and call `client.models.generate_content()`. Docs: `https://ai.google.dev/gemini-api/docs`. Supports models like `gemini-2.5-flash` and advanced features such as long context, image generation, and structured JSON output.
+export GEMINI_API_KEY="AIzaSyBqjEfPFKbcgkgGnErq2mf11g55ieKk0Tw"
+
+# OpenAI
+# Use the OpenAI API for advanced text, code, image, and audio generation or analysis. Authenticate with your API key via the `OPENAI_API_KEY` environment variable (and optional `OPENAI_API_BASE` url). Initialize the OpenAI Python SDK (https://github.com/openai/openai-python) using ‎`client = OpenAI()`. For text tasks, call ‎`client.responses.create(model="gpt-5", input="your prompt")`. Specify the model (e.g., ‎`gpt-5`) and input text. Supports streaming, structured output, and multimodal capabilities. API documentation: https://platform.openai.com/docs/.
+export OPENAI_API_KEY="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"
+export OPENAI_API_BASE=""
+export OPENAI_BASE_URL="https://api.openai.com/v1"
+
+# connectors_GH_TOKEN
+export GH_TOKEN="ghu_69dS3xkTYlQKqjAgfdpadh28QpWX240wFDuU"
+
+# connectors_GOOGLE_DRIVE_TOKEN
+export GOOGLE_DRIVE_TOKEN=""
+
